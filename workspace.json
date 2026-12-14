@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "4fa2d026431e6bd9",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5f12a4137f59cee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7ad035225f08a289",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "グラフビュー"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "45d5358f2564cdba",
+    "type": "split",
+    "children": [
+      {
+        "id": "74734d474c582b8f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "918be7a75da75071",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "2dc0843ab6dbeb5b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "38d413ea9dd320e8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "513ef164c4fcb838",
+    "type": "split",
+    "children": [
+      {
+        "id": "169398bf68b87ed5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3cd1aeb125311e16",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "機械設備工事(東京都)2026積算実務マニュアル.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "バックリンク"
+            }
+          },
+          {
+            "id": "2a498944119997bc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "機械設備工事(東京都)2026積算実務マニュアル.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "アウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "923242514922c469",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "5cb4dd60cc1a771f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "a3b52b4388605ef8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "機械設備工事(東京都)2026積算実務マニュアル.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "アウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "7ad035225f08a289",
+  "lastOpenFiles": [
+    "実行予算/瑞江/~$【瑞江】見積書_全体.xlsx",
+    "実行予算/瑞江/~$【瑞江】予算書_9千万.xlsx",
+    "実行予算/瑞江/0A89EB00",
+    "見積/価格表/継手類の割合.md",
+    "見積/価格表/原本/~$渡辺パイプ_見積単価表_2026-12-02.xlsx",
+    "積算マニュアル/本文/参考歩掛/参考歩掛_機械設備編.md",
+    "積算マニュアル/_tools/youryou_bangou_kesu.ps1",
+    "工事用/施工要領書/消火/改訂案/mso37A0.tmp",
+    "工事用/施工要領書/消火/改訂案/263ABB00",
+    "工事用/施工要領書/消火/改訂案/~$消火施工要領書(1~30)_令和7年版対応案.xlsx",
+    "工事用/施工要領書/消火/エクセル/~$消火施工要領書(1~30).xlsx",
+    "工事用/施工要領書/消火/改訂案/mso209C.tmp",
+    "工事用/施工要領書/消火/改訂案/2F17BB00",
+    "工事用/施工要領書/索引.md",
+    "工事用/施工要領書/基礎・据付/目次.md",
+    "工事用/施工要領書/基礎・据付/3．(20～42)機器の基礎・据付.md",
+    "工事用/施工要領書/基礎・据付/2．(1～19)施工要領.md",
+    "工事用/施工要領書/基礎・据付/1．目次.md",
+    "工事用/施工要領書/搬入計画/目次.md",
+    "工事用/施工要領書/搬入計画/搬入施工要領(1~27).md",
+    "工事用/施工要領書/計装/目次.md",
+    "工事用/施工要領書/計装/計装工事施工要領書(8~29) 2(施工).md",
+    "工事用/施工要領書/計装/計装工事施工要領書(30~37) 3(機器取付).md",
+    "工事用/施工要領書/計装/計装工事施工要領書(1~7) 1(表紙～機材).md",
+    "工事用/施工要領書/保温・塗装/目次.md",
+    "工事用/施工要領書/保温・塗装/C2.(76～87)(SHASE-Sに基づく一般仕様） 塗装.md",
+    "工事用/施工要領書/保温・塗装/C1.(68～75)(公共建築工事（H28年版）仕様） 塗装.md",
+    "工事用/施工要領書/保温・塗装/B4.(64～67)(SHASE-Sに基づく一般仕様） 保温施工（衛生配管）.md",
+    "工事用/施工要領書/保温・塗装/B3.(58～63)(SHASE-Sに基づく一般仕様） 保温施工（空調配管）.md",
+    "工事用/施工要領書/保温・塗装/B2.(49～57)(SHASE-Sに基づく一般仕様） 保温施工（機器・ダクト）.md",
+    "工事用/施工要領書/保温・塗装/B1.(34～48)(SHASE-Sに基づく一般仕様） 保温材料・規格.md",
+    "工事用/施工要領書/保温・塗装/A3.(公共建築工事(23～33)（H28年版）仕様） 保温施工（配管）.md",
+    "工事用/施工要領書/保温・塗装/A2.(公共建築工事(16～22)（H28年版）仕様） 保温施工（機器・ダクト）.md",
+    "工事用/施工要領書/保温・塗装/A1.(公共建築工事(1～15)（H28年版）仕様） 保温材料・規格.md",
+    "工事用/施工要領書/保温・塗装/A0.保温・塗装編目次.md",
+    "工事用/施工要領書/ダクト/目次.md",
+    "見積/拾い/大山ねず_色塗り/排水_配置図.png",
+    "見積/拾い/大山ねず_色塗り/排水_詳細図.png",
+    "見積/拾い/大山ねず_色塗り/排水_2階平面.png",
+    "見積/拾い/大山ねず_色塗り/排水_1階平面.png",
+    "見積/拾い/大山ねず_色塗り/ダクト_2階.png",
+    "見積/拾い/大山ねず_色塗り/ダクト_1階.png"
+  ]
+}
